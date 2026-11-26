@@ -76,7 +76,8 @@
       "hunter": {
         "tag": "Data & IA · projet perso 2026",
         "title": "hallucination-hunter",
-        "desc": "J'ai demandé à une IA de lister les jeux de 22 studios, puis j'ai vérifié chaque réponse. Concrètement, un LLM local (Qwen 3 via Ollama) répond, et chaque jeu cité est confronté à Wikidata. Résultat : seule une minorité des jeux cités est juste, et le modèle prête plus souvent de vrais jeux au mauvais studio qu'il n'en invente. Avec un tableau de bord Streamlit pour suivre les mesures et tester n'importe quel studio."
+        "desc": "J'ai demandé à une IA de lister les jeux de 22 studios, puis j'ai vérifié chaque réponse. Concrètement, un LLM local (Qwen 3 via Ollama) répond, et chaque jeu cité est confronté à Wikidata. Résultat : seule une minorité des jeux cités est juste, et le modèle prête plus souvent de vrais jeux au mauvais studio qu'il n'en invente. Avec un tableau de bord Streamlit pour suivre les mesures et tester n'importe quel studio.",
+        "v2": "Quatre variantes comparées : avec un temps de réflexion, le même modèle passe de 14 % à 44 % de précision."
       },
       "blindtest": {
         "tag": "Moteur temps réel · en cours",

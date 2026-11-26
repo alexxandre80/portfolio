@@ -76,7 +76,8 @@
       "hunter": {
         "tag": "Data & AI · 2026 side project",
         "title": "hallucination-hunter",
-        "desc": "I asked an AI to list the games of 22 studios, then checked every answer. In practice, a local LLM (Qwen 3 via Ollama) answers, and each game it cites is checked against Wikidata. Result: only a minority of the cited games are right, and the model credits real games to the wrong studio more often than it invents them. With a Streamlit dashboard to follow the runs and test any studio."
+        "desc": "I asked an AI to list the games of 22 studios, then checked every answer. In practice, a local LLM (Qwen 3 via Ollama) answers, and each game it cites is checked against Wikidata. Result: only a minority of the cited games are right, and the model credits real games to the wrong studio more often than it invents them. With a Streamlit dashboard to follow the runs and test any studio.",
+        "v2": "Four variants compared: given time to reason, the same model goes from 14% to 44% precision."
       },
       "blindtest": {
         "tag": "Real-time engine · in progress",

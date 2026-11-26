@@ -92,6 +92,12 @@ export function Projects({ dict }: { dict: Dictionary["projects"] }) {
                   <span className={`block font-mono text-[11px] text-muted ${p.href ? "pr-24" : ""}`}>{t.tag}</span>
                   <h3 className="mt-1.5 text-xl font-semibold tracking-[-0.02em]">{t.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{t.desc}</p>
+                  {/* Résultat le plus parlant de la v2 de hallucination-hunter */}
+                  {"v2" in t && (
+                    <p className="mt-2 text-sm leading-relaxed">
+                      <span className="font-mono text-xs font-medium text-accent">v2</span> · {t.v2}
+                    </p>
+                  )}
                   {p.visual && <Chips items={p.stack} />}
                 </div>
                 {p.visual === "engine" && <EngineDiagram labels={dict.engine} />}
