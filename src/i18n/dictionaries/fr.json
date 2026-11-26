@@ -77,7 +77,7 @@
         "tag": "Data & IA · projet perso 2026",
         "title": "hallucination-hunter",
         "desc": "J'ai demandé à une IA de lister les jeux de 22 studios, puis j'ai vérifié chaque réponse. Concrètement, un LLM local (Qwen 3 via Ollama) répond, et chaque jeu cité est confronté à Wikidata. Résultat : seule une minorité des jeux cités est juste, et le modèle prête plus souvent de vrais jeux au mauvais studio qu'il n'en invente. Avec un tableau de bord Streamlit pour suivre les mesures et tester n'importe quel studio.",
-        "v2": "Quatre variantes comparées : avec un temps de réflexion, le même modèle passe de 14 % à 44 % de précision."
+        "v2": "Quatre variantes comparées : quand on le laisse raisonner, deepseek-r1 passe de 14 % à 44 % de précision stricte."
       },
       "blindtest": {
         "tag": "Moteur temps réel · en cours",
@@ -389,7 +389,7 @@
   },
   "marquee": {
     "label": "Les outils que j'utilise au quotidien",
-    "site": "Ce site : Next.js, GSAP et Lenis",
+    "site": "Ce site : Next.js, GSAP (animations) et Lenis (défilement fluide)",
     "source": "code source"
   }
 }

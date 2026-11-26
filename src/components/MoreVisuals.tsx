@@ -32,7 +32,7 @@ export function AgentVisual({ labels }: { labels: AgentLabels }) {
       const tl = gsap.timeline({ repeat: -1, repeatDelay: 0.8, paused: true });
       tl.set(".astage", { opacity: 0.7, borderColor: "var(--line)" })
         .set(".acheck", { scale: 0 })
-        .set(".abadge", { scale: 0.6, opacity: 0 });
+        .set(".abadge", { scale: 0.9, opacity: 0.45 });
       gsap.utils.toArray<HTMLElement>(".astage").forEach((stage) => {
         tl.to(stage, { opacity: 1, borderColor: "var(--accent)", duration: 0.35, ease: "power2.out" }, "+=0.35")
           .to(stage.querySelectorAll(".acheck"), { scale: 1, duration: 0.3, ease: "back.out(3)" }, "+=0.25")
